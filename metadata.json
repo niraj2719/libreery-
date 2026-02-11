@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Infinite Library",
+  "description": "An AI-powered digital library that provides unlimited access to book insights, summaries, and AI-generated reading experiences using Gemini search grounding.",
+  "requestFramePermissions": []
+}
